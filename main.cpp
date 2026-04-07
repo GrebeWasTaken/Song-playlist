@@ -40,5 +40,10 @@ int main()
   cout << "Total playlist length: " << totalLengthMinutes << " minutes" << endl;
   cout << endl;
 
-  cout << "Updated playlist"
+  cout << "Updated playlist:" << endl;
+  for (size_t i = 0; i < count; i++)
+  {
+    /* code */
+  }
+  
 }
