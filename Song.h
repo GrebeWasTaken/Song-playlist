@@ -20,7 +20,7 @@ enum Genre{
   POP,
   ROCK,
   JAZZ,
-  
+  CLASSICAL
 }
 
 
