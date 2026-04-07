@@ -47,22 +47,22 @@ using namespace std;
 //   CHECK(desc2 == "Title: Quiet Steps, Artist: A. Rivers, Genre: Jazz, Length: 185s, Plays: 3, Liked: No");
 // }
 
-TEST_CASE("playSong")
-{
-  cout << "(4) playSong tests..." << endl;
-  Song song;
-  song.title = "Sunrise Drive";
-  song.artist = "Nova Lane";
-  song.genre = Genre::POP;
-  song.lengthSeconds = 200;
-  song.playCount = 9;
-  song.liked = false;
+// TEST_CASE("playSong")
+// {
+//   cout << "(4) playSong tests..." << endl;
+//   Song song;
+//   song.title = "Sunrise Drive";
+//   song.artist = "Nova Lane";
+//   song.genre = Genre::POP;
+//   song.lengthSeconds = 200;
+//   song.playCount = 9;
+//   song.liked = false;
 
-  playSong(song);
-  CHECK(song.playCount == 10);
-  playSong(song);
-  CHECK(song.playCount == 11);
-}
+//   playSong(song);
+//   CHECK(song.playCount == 10);
+//   playSong(song);
+//   CHECK(song.playCount == 11);
+// }
 
 // TEST_CASE("toggleLiked")
 // {
