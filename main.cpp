@@ -17,6 +17,9 @@ int main()
     {"John Cage's 4'33", "Joel Hochberg", CLASSICAL, 764, 57, true}, 
   };
 
+  //highly recomend the john cage song it is just a man sitting at a piano on stage for 8 minutes
+  
+
     cout << getSetupVerificationMessage() << endl;
     cout << message << endl;
 }
