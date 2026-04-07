@@ -21,7 +21,7 @@ int main()
   };
   //highly recomend the john cage song it is just a man sitting at a piano on stage for 8 minutes
 
+  double to
 
     cout << getSetupVerificationMessage() << endl;
-    cout << message << endl;
 }
