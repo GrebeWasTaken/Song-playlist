@@ -42,7 +42,7 @@ int main()
 
   cout << "Updated playlist:" << endl;
   for (const Song& song : playlist){
-    /* code */
+    cout << get
   }
   
 }
