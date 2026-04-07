@@ -47,7 +47,7 @@ Genre stringToGenre(const std::string& genreStr);
  * @brief Song struct represents a song with playlist-related information.
  */
 // TODO - define the Song struct
-struct {
+struct Song{
   std::string title;
   std::string artist;
   Genre genre;

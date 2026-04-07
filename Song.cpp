@@ -5,6 +5,7 @@ using namespace std;
 #include "Song.h"
 
 
+
 // Define functions here based on the declarations in Song.h
 
 string getSetupVerificationMessage() {
