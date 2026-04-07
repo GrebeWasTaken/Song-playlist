@@ -23,7 +23,7 @@ int main()
 
   double totalLengthMinutes = 0.0;
 
-  
+  cout
 
-    cout << getSetupVerificationMessage() << endl;
+  cout << getSetupVerificationMessage() << endl;
 }
