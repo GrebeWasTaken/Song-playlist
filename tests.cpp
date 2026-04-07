@@ -64,24 +64,24 @@ using namespace std;
 //   CHECK(song.playCount == 11);
 // }
 
-// TEST_CASE("toggleLiked")
-// {
-//   cout << "(5) toggleLiked tests..." << endl;
-//   Song song = {"Paper Moon", "Lena Hart", Genre::CLASSICAL, 240, 25, false};
-
-//   toggleLiked(song);
-//   CHECK(song.liked == true);
-
-//   toggleLiked(song);
-//   CHECK(song.liked == false);
-// }
-
-TEST_CASE("getLengthMinutes")
+TEST_CASE("toggleLiked")
 {
-  cout << "(6) getLengthMinutes tests..." << endl;
-  Song song = {"Short Tune", "DJ Test", Genre::POP, 150, 0, false};
-  CHECK(getLengthMinutes(song) == Approx(2.5));
+  cout << "(5) toggleLiked tests..." << endl;
+  Song song = {"Paper Moon", "Lena Hart", Genre::CLASSICAL, 240, 25, false};
 
-  Song song2 = {"Long Form", "Ensemble", Genre::JAZZ, 315, 44, true};
-  CHECK(getLengthMinutes(song2) == Approx(5.25));
+  toggleLiked(song);
+  CHECK(song.liked == true);
+
+  toggleLiked(song);
+  CHECK(song.liked == false);
 }
+
+// TEST_CASE("getLengthMinutes")
+// {
+//   cout << "(6) getLengthMinutes tests..." << endl;
+//   Song song = {"Short Tune", "DJ Test", Genre::POP, 150, 0, false};
+//   CHECK(getLengthMinutes(song) == Approx(2.5));
+
+//   Song song2 = {"Long Form", "Ensemble", Genre::JAZZ, 315, 44, true};
+//   CHECK(getLengthMinutes(song2) == Approx(5.25));
+// }
