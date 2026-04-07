@@ -5,14 +5,14 @@ using namespace std;
 #include "Song.h"
 
 std::string genreToString(Genre genre){
-  if (genre == C){
-    return "Pop";
+  if (genre == CLASSICAL){
+    return "Classical";
   } else if (genre == ROCK){
     return "Rock";
   } else if (genre == JAZZ){
     return "Jazz";
   } else{
-    return "Classical";
+    return ;
   }
 }
 
