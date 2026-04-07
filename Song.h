@@ -52,7 +52,8 @@ struct {
   std::string artist;
   Genre genre;
   int lengthSeconds;
-  int playC
+  int playCount;
+  bool 
 };
 
 
