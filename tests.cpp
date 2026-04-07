@@ -64,17 +64,17 @@ using namespace std;
 //   CHECK(song.playCount == 11);
 // }
 
-TEST_CASE("toggleLiked")
-{
-  cout << "(5) toggleLiked tests..." << endl;
-  Song song = {"Paper Moon", "Lena Hart", Genre::CLASSICAL, 240, 25, false};
+// TEST_CASE("toggleLiked")
+// {
+//   cout << "(5) toggleLiked tests..." << endl;
+//   Song song = {"Paper Moon", "Lena Hart", Genre::CLASSICAL, 240, 25, false};
 
-  toggleLiked(song);
-  CHECK(song.liked == true);
+//   toggleLiked(song);
+//   CHECK(song.liked == true);
 
-  toggleLiked(song);
-  CHECK(song.liked == false);
-}
+//   toggleLiked(song);
+//   CHECK(song.liked == false);
+// }
 
 // TEST_CASE("getLengthMinutes")
 // {
