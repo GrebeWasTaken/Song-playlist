@@ -41,8 +41,7 @@ int main()
   cout << endl;
 
   cout << "Updated playlist:" << endl;
-  for (size_t i = 0; i < count; i++)
-  {
+  for (){
     /* code */
   }
   
