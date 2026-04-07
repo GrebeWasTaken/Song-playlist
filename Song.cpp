@@ -28,7 +28,7 @@ Genre stringToGenre(const std::string& genreStr){
   }
 }
 
-std::
+std::string get
 
 // Define functions here based on the declarations in Song.h
 
