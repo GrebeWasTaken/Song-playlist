@@ -13,7 +13,7 @@ int main()
     {"A Very 1999 Christmas", "Jschlatt", JAZZ, 173, 6, true},
     {"generic bach music", "Johann Sebastian Bach", CLASSICAL, 1020, 2, false},
     {"Bang the Drum All Day", "Todd Rundgren", ROCK, 215, 1, false},
-    {"Sea lion", "Yuno Miles", POP, }
+    {"Sea lion", "Yuno Miles", POP, 118, 23, true}
   };
 
     cout << getSetupVerificationMessage() << endl;
