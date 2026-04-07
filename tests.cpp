@@ -35,17 +35,17 @@ using namespace std;
 //   CHECK(genreToString(Genre::CLASSICAL) == "Classical");
 // }
 
-// TEST_CASE("getDescription")
-// {
-//   cout << "(3) getDescription tests..." << endl;
-//   Song song = {"Blue Sky", "The Notes", Genre::ROCK, 210, 17, true};
-//   std::string desc = getDescription(song);
-//   CHECK(desc == "Title: Blue Sky, Artist: The Notes, Genre: Rock, Length: 210s, Plays: 17, Liked: Yes");
-//
-//   Song song2 = {"Quiet Steps", "A. Rivers", Genre::JAZZ, 185, 3, false};
-//   std::string desc2 = getDescription(song2);
-//   CHECK(desc2 == "Title: Quiet Steps, Artist: A. Rivers, Genre: Jazz, Length: 185s, Plays: 3, Liked: No");
-// }
+TEST_CASE("getDescription")
+{
+  cout << "(3) getDescription tests..." << endl;
+  Song song = {"Blue Sky", "The Notes", Genre::ROCK, 210, 17, true};
+  std::string desc = getDescription(song);
+  CHECK(desc == "Title: Blue Sky, Artist: The Notes, Genre: Rock, Length: 210s, Plays: 17, Liked: Yes");
+
+  Song song2 = {"Quiet Steps", "A. Rivers", Genre::JAZZ, 185, 3, false};
+  std::string desc2 = getDescription(song2);
+  CHECK(desc2 == "Title: Quiet Steps, Artist: A. Rivers, Genre: Jazz, Length: 185s, Plays: 3, Liked: No");
+}
 
 // TEST_CASE("playSong")
 // {
