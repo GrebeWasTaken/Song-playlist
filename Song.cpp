@@ -51,7 +51,9 @@ void playSong(Song& song){
 }
 
 //getLengthMinutes
-double getLengthMinutes()
+double getLengthMinutes(const Song& song){
+  
+}
 
 //toggleLiked
 
