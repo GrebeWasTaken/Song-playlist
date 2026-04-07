@@ -21,7 +21,7 @@ enum Genre{
   ROCK,
   JAZZ,
   CLASSICAL
-}
+};
 
 
 /**
@@ -47,6 +47,10 @@ Genre stringToGenre(const std::string& genreStr);
  * @brief Song struct represents a song with playlist-related information.
  */
 // TODO - define the Song struct
+struct Song
+{
+  /* data */
+};
 
 
 
