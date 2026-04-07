@@ -26,7 +26,9 @@ int main()
   cout << getSetupVerificationMessage() << endl;
 
   cout << "Original playlist:" << endl;
-  for (const Song)
+  for (const Song& song : playlist){
+    
+  }
 }
 
   
