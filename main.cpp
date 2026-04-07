@@ -27,7 +27,7 @@ int main()
 
   cout << "Original playlist:" << endl;
   for (const Song& song : playlist){
-    
+    cout << getDescription
   }
 }
 
