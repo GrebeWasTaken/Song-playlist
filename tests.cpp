@@ -26,14 +26,14 @@ TEST_CASE("stringToGenre")
   CHECK(stringToGenre("") == Genre::POP);
 }
 
-// TEST_CASE("genreToString")
-// {
-//   cout << "(2) genreToString tests..." << endl;
-//   CHECK(genreToString(Genre::POP) == "Pop");
-//   CHECK(genreToString(Genre::ROCK) == "Rock");
-//   CHECK(genreToString(Genre::JAZZ) == "Jazz");
-//   CHECK(genreToString(Genre::CLASSICAL) == "Classical");
-// }
+TEST_CASE("genreToString")
+{
+  cout << "(2) genreToString tests..." << endl;
+  CHECK(genreToString(Genre::POP) == "Pop");
+  CHECK(genreToString(Genre::ROCK) == "Rock");
+  CHECK(genreToString(Genre::JAZZ) == "Jazz");
+  CHECK(genreToString(Genre::CLASSICAL) == "Classical");
+}
 
 // TEST_CASE("getDescription")
 // {
