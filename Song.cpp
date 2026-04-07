@@ -56,7 +56,9 @@ double getLengthMinutes(const Song& song){
 }
 
 //toggleLiked
-void toggleLiked(Song& song)
+void toggleLiked(Song& song){
+  song.liked = 
+}
 
 // Define functions here based on the declarations in Song.h
 
