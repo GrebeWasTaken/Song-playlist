@@ -41,8 +41,8 @@ int main()
   cout << endl;
 
   cout << "Updated playlist:" << endl;
-  for (const Song& song : playlist){
+  for (const Song& song : playlist) {
     cout << getDescription(song) << endl;
   }
-  
+  return 0;
 }
