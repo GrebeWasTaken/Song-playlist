@@ -11,7 +11,7 @@ std::string genreToString(Genre genre){
     return "Rock";
   } else if (genre == JAZZ){
     return "Jazz";
-  } 
+  } else}
 }
 
 // Define functions here based on the declarations in Song.h
