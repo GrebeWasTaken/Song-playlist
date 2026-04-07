@@ -16,7 +16,7 @@ int main()
     {"Sea lion", "Yuno Miles", POP, 118, 23, true},
     {"John Cage's 4'33", "Joel Hochberg", CLASSICAL, 764, 57, true}, 
     {"already running outa ideas jazz", "me", JAZZ, 15, 20, false},
-    {"literally worst song ever", "Kanye", POP, 360, 1, false},
+    {"literally worst song ever", "Kanye", POP, 210, 1, false},
     {"Triohatala", "Stimmhorn", CLASSICAL,}
   };
 
