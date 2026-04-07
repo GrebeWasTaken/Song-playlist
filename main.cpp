@@ -7,8 +7,8 @@ using namespace std;
 
 int main()
 {
+  vector,
 
-  
     cout << getSetupVerificationMessage() << endl;
     cout << message << endl;
 }
