@@ -5,7 +5,7 @@ using namespace std;
 #include "Song.h"
 
 std::string genreToString(Genre genre){
-  if (genre == POP){
+  if (genre == C){
     return "Pop";
   } else if (genre == ROCK){
     return "Rock";
