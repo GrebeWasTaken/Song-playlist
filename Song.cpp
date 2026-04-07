@@ -16,10 +16,10 @@ std::string genreToString(Genre genre){
   }
 }
 
-std::string stringToGenre(const std::string& genreSt){
-  if (genreString == "Pop"){
+std::string stringToGenre(const std::string& genreStr){
+  if (genreStr == "Pop"){
     return POP;
-  } else if (genreString == "Rock"){
+  } else if (genreStr == "Rock"){
     return ROCK;
   } else if (genreString == "Jazz"){
     return JAZZ;
