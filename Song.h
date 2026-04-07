@@ -50,7 +50,7 @@ Genre stringToGenre(const std::string& genreStr);
 struct {
   std::string title;
   std::string artist;
-  
+  Gengre genreToString
 };
 
 
