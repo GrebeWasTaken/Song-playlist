@@ -40,7 +40,8 @@ std::string getDescription(const Song& song){
   return "Title: " + song.title + 
   ", Artist: " + song.artist + 
   ", Genre: " + std::to_string(song.lengthSeconds) + "s" +
-  ", Plays: " + std::to_string(song.playCount)
+  ", Plays: " + std::to_string(song.playCount) + 
+  ", "
 
 }
 
