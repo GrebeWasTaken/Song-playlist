@@ -33,7 +33,9 @@ std::string getDescription(const Song& song){
 
   if (song.liked){
     likedText = "Yes";
-  } else
+  } else{
+    likedText = ""
+  }
 }
 
 // playSong
