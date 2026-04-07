@@ -7,7 +7,7 @@ using namespace std;
 
 int main()
 {
-  vector,
+  vector<Song> playlist
 
     cout << getSetupVerificationMessage() << endl;
     cout << message << endl;
