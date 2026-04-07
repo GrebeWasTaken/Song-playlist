@@ -11,7 +11,7 @@ int main()
     {"generic rock song", "dingus supreme", ROCK, 210, 17,  true},
     {"generic pop", "Drake", POP, 185, 9, false},
     {"A Very 1999 Christmas", "Jschlatt", JAZZ, 173, 6, true},
-    {"generic "}
+    {"generic bach music", ""}
   };
 
     cout << getSetupVerificationMessage() << endl;
