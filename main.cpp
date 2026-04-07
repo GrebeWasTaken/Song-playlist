@@ -17,7 +17,7 @@ int main()
     {"John Cage's 4'33", "Joel Hochberg", CLASSICAL, 764, 57, true}, 
     {"already running outa ideas jazz", "me", JAZZ, 15, 20, false},
     {"literally worst song ever", "Kanye", POP, 210, 1, false},
-    {"Triohatala", "Stimmhorn", CLASSICAL, 2}
+    {"Triohatala", "Stimmhorn", CLASSICAL, 240, 10, true};
   };
 
   //highly recomend the john cage song it is just a man sitting at a piano on stage for 8 minutes
