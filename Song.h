@@ -17,6 +17,8 @@ std::string getSetupVerificationMessage();
  */
 // TODO - define the Genre enum
 
+
+
 /**
  * @brief genreToString converts a Genre enum to its string representation.
  *
