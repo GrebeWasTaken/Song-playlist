@@ -17,7 +17,7 @@ std::string getSetupVerificationMessage();
  */
 // TODO - define the Genre enum
 enum Genre{
-  
+  P
 }
 
 
