@@ -8,7 +8,7 @@ using namespace std;
 int main()
 {
   vector<Song> playlist = {
-
+    
   };
 
     cout << getSetupVerificationMessage() << endl;
