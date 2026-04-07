@@ -8,11 +8,11 @@ using doctest::Approx;
 
 using namespace std;
 
-TEST_CASE("setup verification")
-{
-  string message = getSetupVerificationMessage();
-  cout << message << endl;
-}
+// TEST_CASE("setup verification")
+// {
+//   string message = getSetupVerificationMessage();
+//   cout << message << endl;
+// }
 
 // TEST_CASE("stringToGenre")
 // {
