@@ -15,7 +15,8 @@ int main()
     {"Bang the Drum All Day", "Todd Rundgren", ROCK, 215, 1, false},
     {"Sea lion", "Yuno Miles", POP, 118, 23, true},
     {"John Cage's 4'33", "Joel Hochberg", CLASSICAL, 764, 57, true}, 
-    {"already running outa ideas jazz", "me", JAZZ, }
+    {"already running outa ideas jazz", "me", JAZZ, 15, 20, false},
+    
   };
 
   //highly recomend the john cage song it is just a man sitting at a piano on stage for 8 minutes
