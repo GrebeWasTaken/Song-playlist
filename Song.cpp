@@ -47,7 +47,7 @@ std::string getDescription(const Song& song){
 
 // playSong
 void playSong(Song& song){
-  song.
+  song.playCount++;
 }
 
 //getLengthMinutes
