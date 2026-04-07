@@ -3,51 +3,85 @@
 
 using doctest::Approx;
 
-int squareDifference(int a, int b)
+#include "Song.h"
+#include <string>
+
+using namespace std;
+
+TEST_CASE("setup verification")
 {
-  return (a - b) * (a - b);
+  string message = getSetupVerificationMessage();
+  cout << message << endl;
 }
 
-double distance(int x1, int y1, int x2, int y2)
-{
-  return sqrt(squareDifference(x1, x2) + squareDifference(y1, y2));
-}
+// TEST_CASE("stringToGenre")
+// {
+//   cout << "(1) stringToGenre tests..." << endl;
+//   CHECK(stringToGenre("Pop") == Genre::POP);
+//   CHECK(stringToGenre("Rock") == Genre::ROCK);
+//   CHECK(stringToGenre("Jazz") == Genre::JAZZ);
+//   CHECK(stringToGenre("Classical") == Genre::CLASSICAL);
+//
+//   // Test unknown string defaults to POP
+//   CHECK(stringToGenre("") == Genre::POP);
+// }
 
-TEST_CASE("squareDifference")
-{
-  // if a CHECK fails, the test case as a whole will fail, but still
-  // try the rest of the assertions.
-  CHECK(squareDifference(1, 4) == 9);
+// TEST_CASE("genreToString")
+// {
+//   cout << "(2) genreToString tests..." << endl;
+//   CHECK(genreToString(Genre::POP) == "Pop");
+//   CHECK(genreToString(Genre::ROCK) == "Rock");
+//   CHECK(genreToString(Genre::JAZZ) == "Jazz");
+//   CHECK(genreToString(Genre::CLASSICAL) == "Classical");
+// }
 
-  // if a REQUIRE fails, the rest of the assertions in this
-  // test case aren't even worth trying---just move on to the next
-  // test case.
-  REQUIRE(squareDifference(1, 4) == 9);
+// TEST_CASE("getDescription")
+// {
+//   cout << "(3) getDescription tests..." << endl;
+//   Song song = {"Blue Sky", "The Notes", Genre::ROCK, 210, 17, true};
+//   std::string desc = getDescription(song);
+//   CHECK(desc == "Title: Blue Sky, Artist: The Notes, Genre: Rock, Length: 210s, Plays: 17, Liked: Yes");
+//
+//   Song song2 = {"Quiet Steps", "A. Rivers", Genre::JAZZ, 185, 3, false};
+//   std::string desc2 = getDescription(song2);
+//   CHECK(desc2 == "Title: Quiet Steps, Artist: A. Rivers, Genre: Jazz, Length: 185s, Plays: 3, Liked: No");
+// }
 
-  // Test that ordering does not matter
-  CHECK(squareDifference(4, 1) == 9);
+// TEST_CASE("playSong")
+// {
+//   cout << "(4) playSong tests..." << endl;
+//   Song song;
+//   song.title = "Sunrise Drive";
+//   song.artist = "Nova Lane";
+//   song.genre = Genre::POP;
+//   song.lengthSeconds = 200;
+//   song.playCount = 9;
+//   song.liked = false;
+//
+//   playSong(song);
+//   CHECK(song.playCount == 10);
+//   playSong(song);
+//   CHECK(song.playCount == 11);
+// }
 
-  // Test that negatives are handled
-  int answer3 = squareDifference(-2, -6);
-  CHECK(answer3 == 16);
-}
+// TEST_CASE("toggleLiked")
+// {
+//   cout << "(5) toggleLiked tests..." << endl;
+//   Song song = {"Paper Moon", "Lena Hart", Genre::CLASSICAL, 240, 25, false};
+//
+//   toggleLiked(song);
+//   CHECK(song.liked == true);
+//
+//   toggleLiked(song);
+//   CHECK(song.liked == false);
+// }
 
-TEST_CASE("distance")
-{
-  int x1 = 0, y1 = 0;
-  int x2 = 3, y2 = 4;
-  int x3 = -2, y3 = -2;
-
-  // Approx sees if a double value is "close enough" to believe that any
-  // difference is based on rounding error.  Always test doubles using
-  // Approx.  It only exists in unit tests---do not use in normal code.
-  CHECK(distance(x1, y1, x2, y2) == Approx(5.0));
-
-  // Check reverse direction
-  CHECK(distance(x2, y2, x1, y1) == Approx(5.0));
-
-  // Test some negative coordinate values
-  double answer2 = distance(x1, y1, x3, y3);
-  double answer2Desired = 2 * sqrt(2);
-  CHECK(answer2 == Approx(answer2Desired));
-}
+// TEST_CASE("getLengthMinutes")
+// {
+//   cout << "(6) getLengthMinutes tests..." << endl;
+//   Song song = {"Short Tune", "DJ Test", Genre::POP, 150, 0, false};
+//   CHECK(getLengthMinutes(song) == Approx(2.5));
+//
+//   Song song2 = {"Long Form", "Ensemble", Genre::JAZZ, 315, 44, true};
+//   CHECK(getLengthMinutes(song2) == Approx(5.25));
+// }

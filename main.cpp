@@ -1,8 +1,12 @@
 #include <iostream>
+#include <vector>
 
 using namespace std;
 
+#include "Song.h"
+
 int main()
 {
-  cout << "Hello world" << endl;
+    cout << getSetupVerificationMessage() << endl;
+    cout << message << endl;
 }
