@@ -53,7 +53,7 @@ struct {
   Genre genre;
   int lengthSeconds;
   int playCount;
-  bool 
+  bool liked;
 };
 
 
