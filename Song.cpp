@@ -34,7 +34,7 @@ std::string getDescription(const Song& song){
 
 // playSong
 
-//
+//getLength
 
 // Define functions here based on the declarations in Song.h
 
