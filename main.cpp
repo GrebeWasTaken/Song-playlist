@@ -8,7 +8,8 @@ using namespace std;
 int main()
 {
   vector<Song> playlist = {
-    {"generic rock song", "dingus supreme", ROCK, 210, 17,  true}
+    {"generic rock song", "dingus supreme", ROCK, 210, 17,  true},
+    {""}
   };
 
     cout << getSetupVerificationMessage() << endl;
