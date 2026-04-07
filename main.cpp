@@ -35,7 +35,7 @@ int main()
     playSong(song);
   }
 
-  cout << 
+  cout << "Total playlist length: "
 
 }
 
