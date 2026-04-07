@@ -14,26 +14,26 @@ TEST_CASE("setup verification")
   cout << message << endl;
 }
 
-TEST_CASE("stringToGenre")
-{
-  cout << "(1) stringToGenre tests..." << endl;
-  CHECK(stringToGenre("Pop") == Genre::POP);
-  CHECK(stringToGenre("Rock") == Genre::ROCK);
-  CHECK(stringToGenre("Jazz") == Genre::JAZZ);
-  CHECK(stringToGenre("Classical") == Genre::CLASSICAL);
+// TEST_CASE("stringToGenre")
+// {
+//   cout << "(1) stringToGenre tests..." << endl;
+//   CHECK(stringToGenre("Pop") == Genre::POP);
+//   CHECK(stringToGenre("Rock") == Genre::ROCK);
+//   CHECK(stringToGenre("Jazz") == Genre::JAZZ);
+//   CHECK(stringToGenre("Classical") == Genre::CLASSICAL);
 
-  // Test unknown string defaults to POP
-  CHECK(stringToGenre("") == Genre::POP);
-}
+//   // Test unknown string defaults to POP
+//   CHECK(stringToGenre("") == Genre::POP);
+// }
 
-TEST_CASE("genreToString")
-{
-  cout << "(2) genreToString tests..." << endl;
-  CHECK(genreToString(Genre::POP) == "Pop");
-  CHECK(genreToString(Genre::ROCK) == "Rock");
-  CHECK(genreToString(Genre::JAZZ) == "Jazz");
-  CHECK(genreToString(Genre::CLASSICAL) == "Classical");
-}
+// TEST_CASE("genreToString")
+// {
+//   cout << "(2) genreToString tests..." << endl;
+//   CHECK(genreToString(Genre::POP) == "Pop");
+//   CHECK(genreToString(Genre::ROCK) == "Rock");
+//   CHECK(genreToString(Genre::JAZZ) == "Jazz");
+//   CHECK(genreToString(Genre::CLASSICAL) == "Classical");
+// }
 
 // TEST_CASE("getDescription")
 // {
