@@ -30,6 +30,8 @@ Genre stringToGenre(const std::string& genreStr){
 
 std::string getDescription(const Song& song){
   std::string likedText;
+
+  if (song.liked)
 }
 
 // playSong
