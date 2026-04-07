@@ -16,6 +16,17 @@ std::string genreToString(Genre genre){
   }
 }
 
+std::string stri(Genre genre){
+  if (genre == POP){
+    return "Pop";
+  } else if (genre == ROCK){
+    return "Rock";
+  } else if (genre == JAZZ){
+    return "Jazz";
+  } else{
+    return "Classical";
+  }
+}
 
 
 // Define functions here based on the declarations in Song.h
