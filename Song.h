@@ -16,7 +16,9 @@ std::string getSetupVerificationMessage();
  * @brief Genre enum represents the different genres of songs.
  */
 // TODO - define the Genre enum
-
+enum Genre{
+  
+}
 
 
 /**
