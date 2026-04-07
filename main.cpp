@@ -30,7 +30,9 @@ int main()
     cout << getDescription(song) << endl;
   }
 
-  for (Song& song)
+  for (Song& song : playlist){
+    
+  }
 }
 
   
