@@ -31,7 +31,7 @@ int main()
   }
 
   for (Song& song : playlist){
-    
+    totalLengthMinutes += getLengthMinutes
   }
 }
 
