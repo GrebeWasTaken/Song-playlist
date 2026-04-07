@@ -25,7 +25,7 @@ int main()
 
   cout << getSetupVerificationMessage() << endl;
 
-  cout << "Original playlist:"
+  cout << "Original playlist:"<<en
 }
 
   
