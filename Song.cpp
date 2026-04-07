@@ -51,7 +51,7 @@ void playSong(Song& song){
 }
 
 //getLengthMinutes
-
+double getLengthMinutes()
 
 //toggleLiked
 
