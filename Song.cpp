@@ -6,8 +6,8 @@ using namespace std;
 
 std::string genreToString(Genre genre){
   if (genre == POP){
-    return "Pop"
-  }
+    return "Pop";
+  } else if (genre =)
 }
 
 // Define functions here based on the declarations in Song.h
