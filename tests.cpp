@@ -76,12 +76,12 @@ TEST_CASE("toggleLiked")
   CHECK(song.liked == false);
 }
 
-// TEST_CASE("getLengthMinutes")
-// {
-//   cout << "(6) getLengthMinutes tests..." << endl;
-//   Song song = {"Short Tune", "DJ Test", Genre::POP, 150, 0, false};
-//   CHECK(getLengthMinutes(song) == Approx(2.5));
-//
-//   Song song2 = {"Long Form", "Ensemble", Genre::JAZZ, 315, 44, true};
-//   CHECK(getLengthMinutes(song2) == Approx(5.25));
-// }
+TEST_CASE("getLengthMinutes")
+{
+  cout << "(6) getLengthMinutes tests..." << endl;
+  Song song = {"Short Tune", "DJ Test", Genre::POP, 150, 0, false};
+  CHECK(getLengthMinutes(song) == Approx(2.5));
+
+  Song song2 = {"Long Form", "Ensemble", Genre::JAZZ, 315, 44, true};
+  CHECK(getLengthMinutes(song2) == Approx(5.25));
+}

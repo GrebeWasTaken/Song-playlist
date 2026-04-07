@@ -52,7 +52,7 @@ void playSong(Song& song){
 
 //getLengthMinutes
 double getLengthMinutes(const Song& song){
-  return song.lengthSeconds
+  return song.lengthSeconds / 60.0;
 }
 
 //toggleLiked
