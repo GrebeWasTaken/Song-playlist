@@ -40,5 +40,5 @@ int main()
   cout << "Total playlist length: " << totalLengthMinutes << " minutes" << endl;
   cout << endl;
 
-  
+  cout << "Updated playlist"
 }
