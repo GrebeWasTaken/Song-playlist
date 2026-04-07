@@ -49,6 +49,8 @@ Genre stringToGenre(const std::string& genreStr);
 // TODO - define the Song struct
 struct {
   std::string title;
+  std::string artist;
+  
 };
 
 
