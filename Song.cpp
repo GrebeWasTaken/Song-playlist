@@ -37,7 +37,8 @@ std::string getDescription(const Song& song){
     likedText = "No";
   }
 
-  return "Title: " + song.title + ", Artist: " + song.artist + ""
+  return "Title: " + song.title + 
+  ", Artist: " + song.artist + ", Genre:"
 
 }
 
