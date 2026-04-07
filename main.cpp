@@ -9,7 +9,7 @@ int main()
 {
   vector<Song> playlist = {
     {"generic rock song", "dingus supreme", ROCK, 210, 17,  true},
-    {"generic pop", }
+    {"generic pop", "Drake"}
   };
 
     cout << getSetupVerificationMessage() << endl;
